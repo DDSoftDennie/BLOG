@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kerstkaarten</title>
+<meta name="claude:search" content="Een eenvoudige pagina met drie varianten van een kerstkaart naast elkaar. Elke kaart heeft een donkergroene achtergrond met een rode satijnen strik en de tekst Merry Christmas. De kaarten staan in een rij en stapelen onder elkaar op een smal scherm.">
+<style>
+/* VOICE: rustig, feestelijk. IDEA: kaarten op een tafel. PICTURE: de drie kaarten zelf.
+   COLOUR: diep kerstgroen, wit. TYPE: systeemletter. LAYOUT: drie kolommen, stapelen onder 900px. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ec,#10201a);--ink:light-dark(#14231c,#f1ede6);--card:light-dark(#fff,#18302a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1600px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px)}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;margin:0 0 24px}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+li{background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 2px 10px rgb(0 0 0/.12)}
+img{display:block;width:100%;height:auto}
+figcaption{padding:10px 14px;font-size:15px}
+@media(max-width:900px){ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Kerstkaarten</h1>
+<ul>
+<li><figure style="margin:0">
+<img src="img/kaart-3.png" width="1200" height="630" alt="Kerstkaart met donkergroene achtergrond en rechts een rode satijnen strik op rode glitter. Links een rood springend rendier en in rode letters: Merry Christmas, &amp; Happy New Year, en het citaat: Wishing you a joyful Christmas filled with love and happiness.">
+<figcaption>Variant 1– rode tekst (ontoegankelijk)</figcaption>
+</figure></li>
+<li><figure style="margin:0">
+<img src="img/kaart-2.png" width="1200" height="630" alt="Kerstkaart met donkergroene achtergrond en rechts een rode satijnen strik op rode glitter. Links een crèmekleurig rendier boven een crèmekleurig vlak met in rode letters Merry Christmas, daaronder in witte letters het citaat: Wishing you a joyful Christmas filled with love and happiness.">
+<figcaption>Variant 2 – rode tekst op crème vlak</figcaption>
+</figure></li>
+<li><figure style="margin:0">
+
+<img src="img/kaart-1.png" width="1200" height="630" alt="Kerstkaart met donkergroene achtergrond en rechts een rode satijnen strik op rode glitter. Links een wit springend rendier en in witte letters: Merry Christmas, &amp; Happy New Year, en het citaat: Wishing you a joyful Christmas filled with love and happiness.">
+<figcaption>Variant 3 – witte tekst</figcaption>
+</figure></li>
+</ul>
+</main>
+</body>
+</html>
